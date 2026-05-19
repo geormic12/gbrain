@@ -125,3 +125,13 @@ These apply to ALL brain-writing skills:
 | "make pdf from brain", "brain pdf", "convert brain page to pdf", "publish this page as pdf", "export brain page" | `skills/brain-pdf/SKILL.md` |
 | "voice note", "ingest this voice memo", "transcribe and file", "voice note ingest", "save this audio note" | `skills/voice-note-ingest/SKILL.md` |
 
+## Operational discipline (always-on for matching triggers)
+
+These are guards that fire on the specified triggers across every project and every worktree. They were inline rules in Mike's pre-rewrite global CLAUDE.md; Stage 5 (2026-05-18) skillified them. Triggers match as substrings against the user's current message.
+
+| Trigger | Skill |
+|---------|-------|
+| "synced with main", "pushed", "deployed", "tests pass", "build passes", "caught up with main", "deleted", "running on port", "show me the receipts", "did you push that", "is it deployed" | `skills/state-claims-receipts/SKILL.md` |
+| "save this to memory", "write to memory", "remember this", "save to brain", "this conversation is on track", "worktree memory", "project memory", "add to project memory" | `skills/worktree-memory-hygiene/SKILL.md` |
+| "API key", "API token", "where should I put the token", "store this credential", "save the secret", ".env file", "environment variable", "store this safely" | `skills/credential-management/SKILL.md` |
+| "fix this bug", "debug this", "what's broken", "why is this failing", "why is this broken", "the error says", "troubleshoot this", "this is broken" | `skills/investigate-before-fix/SKILL.md` |

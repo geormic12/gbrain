@@ -1,0 +1,8 @@
+// Routing eval fixtures for skills/credential-management.
+// Each intent contains at least one trigger phrase as substring.
+{"intent":"Where should I put the API key for Cloudflare?","expected_skill":"credential-management"}
+{"intent":"Store this credential safely for me","expected_skill":"credential-management"}
+{"intent":"Save the secret to my .env file","expected_skill":"credential-management"}
+{"intent":"Here's an API token, please add it as an environment variable","expected_skill":"credential-management"}
+{"intent":"Set up the API key the right way","expected_skill":"credential-management"}
+{"intent":"I just got a new Stripe API token — where does it go?","expected_skill":"credential-management"}

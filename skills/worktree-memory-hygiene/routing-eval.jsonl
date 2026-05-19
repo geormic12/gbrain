@@ -1,0 +1,8 @@
+// Routing eval fixtures for skills/worktree-memory-hygiene.
+// Avoids the word "track" because data-research uses it as a trigger.
+{"intent":"save this to memory: this conversation is on a feature branch","expected_skill":"worktree-memory-hygiene"}
+{"intent":"write to memory that I'm using port 3003 today","expected_skill":"worktree-memory-hygiene"}
+{"intent":"remember this for next session - half-merged migration","expected_skill":"worktree-memory-hygiene"}
+{"intent":"save to brain that the WIP migration is incomplete","expected_skill":"worktree-memory-hygiene"}
+{"intent":"add to project memory: deploy URL is example.com","expected_skill":"worktree-memory-hygiene"}
+{"intent":"worktree memory note: this branch is broken locally","expected_skill":"worktree-memory-hygiene"}

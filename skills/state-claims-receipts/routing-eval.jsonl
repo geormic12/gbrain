@@ -1,0 +1,8 @@
+// Routing eval fixtures for skills/state-claims-receipts.
+{"intent":"synced with main yet? confirm please","expected_skill":"state-claims-receipts"}
+{"intent":"did you push that branch to origin?","expected_skill":"state-claims-receipts"}
+{"intent":"is it deployed to production yet?","expected_skill":"state-claims-receipts"}
+{"intent":"show me the receipts for the merge you just did","expected_skill":"state-claims-receipts"}
+{"intent":"the tests pass on CI, right? show output","expected_skill":"state-claims-receipts"}
+{"intent":"the build passes after your changes? show the exit code","expected_skill":"state-claims-receipts"}
+{"intent":"you said it was deployed - prove it","expected_skill":"state-claims-receipts"}

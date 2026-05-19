@@ -1,0 +1,8 @@
+// Routing eval fixtures for skills/investigate-before-fix.
+{"intent":"fix this bug in the auth flow please","expected_skill":"investigate-before-fix"}
+{"intent":"why is this failing on prod but not locally?","expected_skill":"investigate-before-fix"}
+{"intent":"the error says EACCES - debug this","expected_skill":"investigate-before-fix"}
+{"intent":"this is broken after the last deploy","expected_skill":"investigate-before-fix"}
+{"intent":"can you debug this database timeout?","expected_skill":"investigate-before-fix"}
+{"intent":"troubleshoot this 500 error from the API","expected_skill":"investigate-before-fix"}
+{"intent":"what's broken with the magic-link flow?","expected_skill":"investigate-before-fix"}

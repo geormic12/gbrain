@@ -213,6 +213,26 @@
       "name": "functional-area-resolver",
       "path": "functional-area-resolver/SKILL.md",
       "description": "Compress an agent's routing file (RESOLVER.md or AGENTS.md) by replacing skill-per-row tables with functional-area dispatcher entries. Two-layer dispatch keeps every sub-skill reachable at ~50% of the file size."
+    },
+    {
+      "name": "state-claims-receipts",
+      "path": "state-claims-receipts/SKILL.md",
+      "description": "Every state claim ('synced', 'pushed', 'deployed', 'tests pass', 'deleted') must include the verifying command output in the SAME response. Fresh git fetch before sync claims; show post-action SHAs; show exit codes for builds; show URLs/port checks for deployments."
+    },
+    {
+      "name": "worktree-memory-hygiene",
+      "path": "worktree-memory-hygiene/SKILL.md",
+      "description": "Don't pollute global per-project memory with worktree-specific state (branch assignments, dev ports, in-flight WIP). Worktree-scoped notes belong in worktree-local files. Hygiene test: if a different worktree reads this, is it still true?"
+    },
+    {
+      "name": "credential-management",
+      "path": "credential-management/SKILL.md",
+      "description": "Credentials go in .env.local at project root with descriptive variable names; ensure .env.local is in .gitignore. Never in source code, CLAUDE.md, or memory files."
+    },
+    {
+      "name": "investigate-before-fix",
+      "path": "investigate-before-fix/SKILL.md",
+      "description": "Investigate before changing. Read the code AND the code it calls. Cross every system boundary by reading the schema. Distinguish success/failure/indeterminate. Validate against real contracts not just mocks. Trace the full call path before declaring solid."
     }
   ],
   "dependencies": {
